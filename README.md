@@ -18,7 +18,7 @@ A production-ready Flutter application showcasing modern mobile app development 
 
 2. Clone and Setup:
    ```bash
-   git clone https://github.com/yourusername/myflyn.git
+   git clone https://github.com/HKAY1/myflyn.git
    cd myflyn
    flutter pub get
    ```
